@@ -1,6 +1,10 @@
 # Emberfall Vale — an open-world micro-adventure
 
-Entry for the make.fun bounty **"Make the best open world game"**
+[![make.fun](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+![rank](https://make.fun/badge/best-open-world-game-20261224-0000/Suolainen7/makefun-emberfall-vale/rank.svg)
+![reward](https://make.fun/badge/best-open-world-game-20261224-0000/Suolainen7/makefun-emberfall-vale/reward.svg)
+
+Entry for the make.fun bounty [**"Make the best open world game"**](https://make.fun/bounty/best-open-world-game-20261224-0000)
 (deadline 2026-12-27 00:00 UTC).
 
 A complete, original open-world game in **one static HTML file** — no
